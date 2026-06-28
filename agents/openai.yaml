@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docx Paper Writer"
+  short_description: "Generate DOCX course design papers"
+  default_prompt: "Use $docx-paper-writer to generate a course design paper from /path/to/workspace."
