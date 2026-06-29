@@ -85,3 +85,6 @@ After each subagent review:
 6. Launch another subagent review on the new version.
 
 Do not stop the loop until a subagent review reports no remaining issues. Then report the final version path and changelog path to the user.
+
+## 设置
+你好
